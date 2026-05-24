@@ -7,4 +7,7 @@ vite.config.js
 .env.*
 .firecrawl/
 src/workflows/*
-
+!src/workflows/example-flow/
+!src/workflows/example-flow/**
+src/workflows/example-flow/.env
+!src/workflows/example-flow/.env.example
